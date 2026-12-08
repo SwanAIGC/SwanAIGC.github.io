@@ -206,7 +206,7 @@ const projects = [
     venue: "Technical Report",
     paperUrl: "https://arxiv.org/abs/2605.30993",
     dailyPaper: {
-      rank: 3,
+      rank: 4,
       date: "June 1, 2026",
       url: "https://huggingface.co/papers/2605.30993",
     },
